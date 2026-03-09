@@ -24,7 +24,7 @@ def expenses():
                         continue  
                     dailyTotal += num
                 # Handle invalid input (non-numeric values)
-                except ValueError: # Data validation: handle non-numeric input. #reference
+                except ValueError: # Data validation: handle non-numeric input. 
                     print("Invalid Input. Please try again")
             dailyExpense.append(dailyTotal)  
             total += dailyTotal
@@ -72,5 +72,6 @@ while True: #Main loop to allow tracking of expenses for multiple weeks
             
     
         
+
 
 
