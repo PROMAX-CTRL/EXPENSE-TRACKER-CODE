@@ -67,7 +67,7 @@ It allows users to register, log in, create and edit recipes, plan meals for the
 
 ### How to Run
 ```
-python recipe_planner.py
+python weekly_meal_planner.py
 ```
 
 ### Files Used
