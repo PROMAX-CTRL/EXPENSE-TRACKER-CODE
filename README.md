@@ -17,7 +17,7 @@ It demonstrates the use of file handling, data validation, and basic CRUD operat
 
 ### How to Run
 ```
-python BOOK LIST.py
+python book_list.py
 ```
 
 ### Concepts Used
@@ -41,7 +41,7 @@ It calculates totals, averages, and identifies the days with the highest and low
 
 ### How to Run
 ```
-python EXPENSE TRACKER.py
+python expense_tracker.py
 ```
 
 ### Concepts Used
